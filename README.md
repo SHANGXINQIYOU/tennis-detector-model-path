@@ -1,0 +1,1 @@
+# tennis-detector-model-path
